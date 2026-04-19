@@ -11,4 +11,6 @@ protoparser chm compiled_path # returns the path of the compiled CHM exec
 protoparser chm download # Downloads the latest CHM exec from GitHub releases
 ```
 
+Or use the online documentation at [ProtoML Documentation - GitHub Pages](https://openducks.github.io/protoml-parser/chm/help-viewer.html)
+
 ProtoML is fully compatible on Windows Setups, Linux is partially tested and MacOS only supports a set of features (e.g. you cannot use the protoviewer)
